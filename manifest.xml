@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<OfficeApp xmlns="http://schemas.microsoft.com/office/appforoffice/1.1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:bt="http://schemas.microsoft.com/office/officeappbasictypes/1.0" xsi:type="TaskPaneApp">
+<Id>5ecc3cf2-7954-4db5-b660-72530c817dbf</Id><Version>1.0.0.0</Version><ProviderName>Phuc Apps</ProviderName><DefaultLocale>en-US</DefaultLocale>
+<DisplayName DefaultValue="Cell Tidy"/><Description DefaultValue="Preview and clean spreadsheet text, flag duplicates, and safely undo reviewed changes."/>
+<IconUrl DefaultValue="https://tanphuccgl.github.io/cell-tidy/assets/icon-32.png"/><HighResolutionIconUrl DefaultValue="https://tanphuccgl.github.io/cell-tidy/assets/icon-64.png"/><SupportUrl DefaultValue="https://tanphuccgl.github.io/cell-tidy/privacy.html"/>
+<AppDomains><AppDomain>https://tanphuccgl.github.io/cell-tidy</AppDomain></AppDomains><Hosts><Host Name="Workbook"/></Hosts>
+<Requirements><Sets DefaultMinVersion="1.1"><Set Name="ExcelApi" MinVersion="1.1"/></Sets></Requirements>
+<DefaultSettings><SourceLocation DefaultValue="https://tanphuccgl.github.io/cell-tidy/index.html"/></DefaultSettings><Permissions>ReadWriteDocument</Permissions>
+<VersionOverrides xmlns="http://schemas.microsoft.com/office/taskpaneappversionoverrides" xsi:type="VersionOverridesV1_0"><Hosts><Host xsi:type="Workbook"><DesktopFormFactor>
+<GetStarted><Title resid="Start.Title"/><Description resid="Start.Description"/><LearnMoreUrl resid="Support.Url"/></GetStarted><FunctionFile resid="Commands.Url"/>
+<ExtensionPoint xsi:type="PrimaryCommandSurface"><OfficeTab id="TabHome"><Group id="CellTidy.Group"><Label resid="Group.Label"/><Icon><bt:Image size="16" resid="Icon.16"/><bt:Image size="32" resid="Icon.32"/><bt:Image size="80" resid="Icon.80"/></Icon>
+<Control xsi:type="Button" id="CellTidy.Open"><Label resid="Button.Label"/><Supertip><Title resid="Button.Label"/><Description resid="Button.Description"/></Supertip><Icon><bt:Image size="16" resid="Icon.16"/><bt:Image size="32" resid="Icon.32"/><bt:Image size="80" resid="Icon.80"/></Icon><Action xsi:type="ShowTaskpane"><TaskpaneId>CellTidy.Taskpane</TaskpaneId><SourceLocation resid="Taskpane.Url"/></Action></Control>
+</Group></OfficeTab></ExtensionPoint></DesktopFormFactor></Host></Hosts><Resources>
+<bt:Images><bt:Image id="Icon.16" DefaultValue="https://tanphuccgl.github.io/cell-tidy/assets/icon-16.png"/><bt:Image id="Icon.32" DefaultValue="https://tanphuccgl.github.io/cell-tidy/assets/icon-32.png"/><bt:Image id="Icon.80" DefaultValue="https://tanphuccgl.github.io/cell-tidy/assets/icon-80.png"/></bt:Images>
+<bt:Urls><bt:Url id="Support.Url" DefaultValue="https://tanphuccgl.github.io/cell-tidy/privacy.html"/><bt:Url id="Commands.Url" DefaultValue="https://tanphuccgl.github.io/cell-tidy/commands.html"/><bt:Url id="Taskpane.Url" DefaultValue="https://tanphuccgl.github.io/cell-tidy/index.html"/></bt:Urls>
+<bt:ShortStrings><bt:String id="Start.Title" DefaultValue="Clean text with Cell Tidy"/><bt:String id="Group.Label" DefaultValue="Cell Tidy"/><bt:String id="Button.Label" DefaultValue="Open Cell Tidy"/></bt:ShortStrings>
+<bt:LongStrings><bt:String id="Start.Description" DefaultValue="Open Cell Tidy from the Home tab to preview changes before applying."/><bt:String id="Button.Description" DefaultValue="Trim spaces, normalize text, flag duplicates and review every change."/></bt:LongStrings>
+</Resources></VersionOverrides></OfficeApp>
