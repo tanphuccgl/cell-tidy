@@ -10,4 +10,4 @@ Excel task pane add-in: text cleanup, preview, duplicate warnings, formula/numbe
 
 ## Release status
 
-Development version. Local browser demo and core checks passed. Actual Excel host testing and Office Store enrollment are still required. Not submitted or certified. This version has no paid features.
+Development version. Local browser demo, core checks and Microsoft Office manifest validation passed. Actual Excel host testing and Office Store enrollment are still required. Not submitted or certified. This version has no paid features.
