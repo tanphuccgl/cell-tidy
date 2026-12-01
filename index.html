@@ -1,1 +1,82 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Cell Tidy — Excel text cleanup</title><link rel="stylesheet" href="style.css"><script src="https://appsforoffice.microsoft.com/lib/1/hosted/office.js"></script></head><body><header><div class="mark">CT</div><div><small>PHUC APPS · EXCEL</small><h1>Cell Tidy</h1><p>A careful cleanup for your spreadsheet text.</p></div></header><main><div id="status" role="status" aria-live="polite">Connecting to Excel. You can also try the local demo.</div><section><h2>1. Choose your text rules</h2><label><input type="checkbox" id="trim" checked>Trim leading and trailing spaces</label><label><input type="checkbox" id="nbsp" checked>Replace non-breaking spaces</label><label><input type="checkbox" id="spaces" checked>Collapse repeated spaces and tabs</label><label><input type="checkbox" id="normalize" checked>Normalize Unicode text (NFC)</label><label><input type="checkbox" id="header" checked>Keep the first row unchanged</label><label for="case">Letter case</label><select id="case"><option value="keep">Keep existing case</option><option value="lower">lowercase</option><option value="upper">UPPERCASE</option></select><div class="buttons"><button id="read" class="primary" disabled>Preview selected cells</button><button id="demo">Try local demo</button></div><p class="note">Numbers and formulas are preserved. Duplicate rows are flagged, never deleted. Up to 5,000 selected cells.</p></section><section><h2>2. Review before applying</h2><p id="summary">No selection read yet.</p><div id="changes" class="scroll"><p class="note">Your before/after preview appears here.</p></div><div id="duplicates"></div><div class="buttons"><button id="apply" class="primary" disabled>Apply reviewed changes</button><button id="undo" disabled>Undo last cleanup</button><button id="export" disabled>Export review JSON</button></div><p class="note">Apply checks that selected cell values still match the preview. Undo checks that the cells still contain this cleanup's results before restoring them. No workbook data is uploaded.</p></section></main><footer><a href="privacy.html">Privacy</a> · <a href="mailto:tphuc.me@gmail.com">Support</a></footer><script type="module" src="app.js"></script></body></html>
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Cell Tidy — Excel text cleanup</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="https://appsforoffice.microsoft.com/lib/1/hosted/office.js"></script>
+  </head>
+  <body>
+    <header>
+      <div class="mark">CT</div>
+      <div>
+        <small>PHUC APPS · EXCEL</small>
+        <h1>Cell Tidy</h1>
+        <p>A careful cleanup for your spreadsheet text.</p>
+      </div>
+    </header>
+    <main>
+      <div id="status" role="status" aria-live="polite">
+        Connecting to Excel. You can also try the local demo.
+      </div>
+      <section>
+        <h2>1. Choose your text rules</h2>
+        <label
+          ><input type="checkbox" id="trim" checked />Trim leading and trailing
+          spaces</label
+        ><label
+          ><input type="checkbox" id="nbsp" checked />Replace non-breaking
+          spaces</label
+        ><label
+          ><input type="checkbox" id="spaces" checked />Collapse repeated spaces
+          and tabs</label
+        ><label
+          ><input type="checkbox" id="normalize" checked />Normalize Unicode
+          text (NFC)</label
+        ><label
+          ><input type="checkbox" id="header" checked />Keep the first row
+          unchanged</label
+        ><label for="case">Letter case</label
+        ><select id="case">
+          <option value="keep">Keep existing case</option>
+          <option value="lower">lowercase</option>
+          <option value="upper">UPPERCASE</option>
+        </select>
+        <div class="buttons">
+          <button id="read" class="primary" disabled>
+            Preview selected cells</button
+          ><button id="demo">Try local demo</button>
+        </div>
+        <p class="note">
+          Numbers and formulas are preserved. Duplicate rows are flagged, never
+          deleted. Up to 5,000 selected cells.
+        </p>
+      </section>
+      <section>
+        <h2>2. Review before applying</h2>
+        <p id="summary">No selection read yet.</p>
+        <div id="changes" class="scroll">
+          <p class="note">Your before/after preview appears here.</p>
+        </div>
+        <div id="duplicates"></div>
+        <div class="buttons">
+          <button id="apply" class="primary" disabled>
+            Apply reviewed changes</button
+          ><button id="undo" disabled>Undo last cleanup</button
+          ><button id="export" disabled>Export review JSON</button>
+        </div>
+        <p class="note">
+          Apply checks that selected cell values still match the preview. Undo
+          checks that the cells still contain this cleanup's results before
+          restoring them. No workbook data is uploaded.
+        </p>
+      </section>
+    </main>
+    <footer>
+      <a href="privacy.html">Privacy</a> ·
+      <a href="mailto:tphuc.me@gmail.com">Support</a>
+    </footer>
+    <script type="module" src="app.js"></script>
+  </body>
+</html>
